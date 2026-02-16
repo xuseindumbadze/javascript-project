@@ -66,17 +66,46 @@ header .main-header .actions .action {
 }
 
 #slider {
+  max-width: 100vw;
   width: 100%;
-  height: 90vh;
+  max-height: 77vh;
   -o-object-fit: cover;
      object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
 }
 
-.text {
+.mefe {
   position: absolute;
-  top: 50%;
-  left: 50%;
+  top: 400px;
+  left: 18%;
   transform: translate(-50%, -50%);
-  color: white;
-  font-size: 40px;
+}
+.mefe .text {
+  font-size: 3.5rem;
+  color: whitesmoke;
+}
+.mefe .span {
+  font-size: 1.2rem;
+  color: whitesmoke;
+  background-color: red;
+  border-radius: 8px;
+  padding: 1px 4px;
+  margin-bottom: 8px;
+}
+.mefe .p1 {
+  font-size: 1rem;
+  color: whitesmoke;
+  padding: 15px 0;
+}
+.mefe .btn1 {
+  color: whitesmoke;
+  font-size: 1.2rem;
+  max-width: 520px;
+  width: 100%;
+  padding: 13px 0;
+  border-radius: 30px;
+  border: 0;
+  background-color: #5b32d6;
+  box-shadow: 0px 5px 10px rg;
 }/*# sourceMappingURL=main.css.map */
